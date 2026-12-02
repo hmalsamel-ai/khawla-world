@@ -1,0 +1,36 @@
+{
+  "name": "khawla-the-world-within",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit -p . && vite build && node scripts/prerender.mjs",
+    "preview": "vite preview",
+    "media": "node scripts/generate-demo-media.mjs",
+    "typecheck": "tsc --noEmit -p .",
+    "build:artifact": "tsc --noEmit -p . && VITE_HASH_ROUTER=1 BASE_PATH=./ vite build --outDir dist-artifact --emptyOutDir && find dist-artifact -name '*.woff' -delete"
+  },
+  "dependencies": {
+    "@fontsource/bodoni-moda": "^5.3.0",
+    "@fontsource/ibm-plex-sans-arabic": "^5.3.0",
+    "@fontsource/manrope": "^5.3.0",
+    "@fontsource/noto-naskh-arabic": "^5.3.0",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "gsap": "^3.15.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "harfbuzzjs": "^1.6.4",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}
